@@ -1,19 +1,34 @@
-# DM - DOWNSCALING MATRIX v0.1 ALPHA
-By BOX3D Studio
 
-Transforme m/n -> x/y | Reduza texturas de 4K para 720p/1080p sem apagar missões, mapas ou arquivos.
+# DM - DOWNSCALING MATRIX v0.2
+### by BOX3D Studio - Jhonatan Barbosa
 
-## O QUE É?
-Otimizador para PC FRACO e FiveM. Ele diminui o peso das texturas do seu jogo, pra ganhar FPS e tirar o lag, sem apagar nada do jogo.
+> **Você já joga em 720p? Então por que seu jogo ocupa espaço de 4K?**
+> O DM tira do seu SSD o que você já não usa. Sem apagar missão, mapa ou arquivo. Sem milagre, só espaço.
 
-## VERSÃO ALPHA - PRECISO DE TESTADORES
-Essa é a primeira versão de teste. Baixe, teste e me fale se funcionou!
+---
 
-## COMO USAR?
-1. Baixe o arquivo DM.py
-2. Instale o Python no seu PC
-3. Rode o DM.py e escolha a pasta do jogo
-4. Escolha 720p ou 1080p e aperte START
+### O QUE O DM FAZ?
 
-## AVISO
-Sempre faça BACKUP antes de usar. O projeto está em testes.
+Se você já joga em 720p dentro do jogo, não faz sentido o jogo ocupar 25GB de textura 4K no seu SSD.
+
+O DM reduz as texturas para o tamanho que você já usa. Exemplo:
+
+**Antes: 25GB -> Depois: 9GB**
+**Você ganhou: 16GB no SSD**
+
+### O QUE O DM NÃO FAZ?
+
+* Não faz milagre de rodar jogo em placa que não foi feita pra ele
+* Não diminui o requisito mínimo da placa de vídeo
+* Não apaga missão, mapa, save ou arquivo do jogo
+* Não mexe em .dds no v0.2, pra não corromper o jogo
+
+Se você joga em capacidade máxima, 4K, não use o DM. O DM é pra quem já joga em 720p / 1024p e quer espaço.
+
+---
+
+### COMO USAR
+
+1. Instale o Python e o Pillow:
+```bash
+pip install Pillow
